@@ -1,5 +1,5 @@
 {% set name = "buildifier" %}
-{% set version = "10.2.0" %}
+{% set version = "10.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/bazelbuild/buildtools/archive/v{{ version }}.tar.gz
-  sha256: 5af90068e9e8812abdc455ad04cc474470bccc8bbabc8b571e3f58a66799680f
+  sha256: 702c430e765721c7936e60904bbd61d66a1830940caefc03b8f0df08281a50f1
   folder: src/github.com/bazelbuild/buildtools
 
 build:
